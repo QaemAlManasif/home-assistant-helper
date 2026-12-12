@@ -1,5 +1,7 @@
 # Set up Home Assistance with the Home Assistant Helper
 
+> The latest version of this guide is at **[qaemdev.com/guides/home-assistance-setup](https://qaemdev.com/guides/home-assistance-setup)**.
+
 Home Assistance puts your Home Assistant on the XENEON EDGE: lights, climate, blinds, media, scenes, locks, sensors and cameras, live, with the controls for each. The widget reaches Home Assistant through the Home Assistant Helper, a free app for your PC, so you'll install that first, then import the widget and connect.
 
 Widgets you imported before the helpers came out may still say **Qaem Hub** in their messages; they mean this helper.
