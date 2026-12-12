@@ -28,4 +28,4 @@ Settings > Apps > Installed apps > **Home Assistant Helper** > Uninstall. Its da
 
 ## Support
 
-https://qaemdev.com/guides/home-assistance-setup
+[Setup guide](SETUP.md)
